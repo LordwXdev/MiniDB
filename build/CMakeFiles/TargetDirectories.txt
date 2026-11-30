@@ -1,0 +1,3 @@
+/home/lord/Desktop/minidb/build/CMakeFiles/minidb.dir
+/home/lord/Desktop/minidb/build/CMakeFiles/edit_cache.dir
+/home/lord/Desktop/minidb/build/CMakeFiles/rebuild_cache.dir
