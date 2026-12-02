@@ -1,9 +1,30 @@
-#include<iostream>
+#include <iostream>
+#include <string>
 
-using namespace std;;;
+int main() {
+    std::cout << "minidb v0.1\n";
 
-int main()
-{
-    cout<<"minidb v0.1";
-    return 1;
+    std::string line;
+
+    while (true) {
+        std::cout << "minidb> " << std::flush;
+
+        if (!std::getline(std::cin, line)) {
+            std::cout << "\nbye\n";
+            break;
+        }
+
+        if (line.empty()) {
+            continue;
+        }
+
+        if (line == "EXIT") {
+            std::cout << "bye\n";
+            break;
+        }
+
+        std::cout << "you typed: " << line << "\n";
+    }
+
+    return 0;
 }
