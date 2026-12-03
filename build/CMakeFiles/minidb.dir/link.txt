@@ -1,1 +1,1 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/minidb.dir/link.d CMakeFiles/minidb.dir/src/main.cpp.o -o minidb
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/minidb.dir/link.d CMakeFiles/minidb.dir/src/main.cpp.o CMakeFiles/minidb.dir/src/kvstore.cpp.o -o minidb

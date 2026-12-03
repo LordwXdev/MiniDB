@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/minidb.dir/link.d"
+  "CMakeFiles/minidb.dir/src/kvstore.cpp.o"
+  "CMakeFiles/minidb.dir/src/kvstore.cpp.o.d"
   "CMakeFiles/minidb.dir/src/main.cpp.o"
   "CMakeFiles/minidb.dir/src/main.cpp.o.d"
   "minidb"

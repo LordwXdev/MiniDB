@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/lord/Desktop/minidb/src/kvstore.cpp" "CMakeFiles/minidb.dir/src/kvstore.cpp.o" "gcc" "CMakeFiles/minidb.dir/src/kvstore.cpp.o.d"
   "/home/lord/Desktop/minidb/src/main.cpp" "CMakeFiles/minidb.dir/src/main.cpp.o" "gcc" "CMakeFiles/minidb.dir/src/main.cpp.o.d"
   "" "minidb" "gcc" "CMakeFiles/minidb.dir/link.d"
   )

@@ -129,6 +129,30 @@ minidb/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/minidb.dir/build.make CMakeFiles/minidb.dir/build
 .PHONY : minidb/fast
 
+src/kvstore.o: src/kvstore.cpp.o
+.PHONY : src/kvstore.o
+
+# target to build an object file
+src/kvstore.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minidb.dir/build.make CMakeFiles/minidb.dir/src/kvstore.cpp.o
+.PHONY : src/kvstore.cpp.o
+
+src/kvstore.i: src/kvstore.cpp.i
+.PHONY : src/kvstore.i
+
+# target to preprocess a source file
+src/kvstore.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minidb.dir/build.make CMakeFiles/minidb.dir/src/kvstore.cpp.i
+.PHONY : src/kvstore.cpp.i
+
+src/kvstore.s: src/kvstore.cpp.s
+.PHONY : src/kvstore.s
+
+# target to generate assembly for a file
+src/kvstore.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minidb.dir/build.make CMakeFiles/minidb.dir/src/kvstore.cpp.s
+.PHONY : src/kvstore.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -162,6 +186,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... minidb"
+	@echo "... src/kvstore.o"
+	@echo "... src/kvstore.i"
+	@echo "... src/kvstore.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
