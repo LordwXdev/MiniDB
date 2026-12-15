@@ -4,6 +4,13 @@
 #include <vector>
 #include "kvstore.h"
 
+const std::string DB_FILE = "minidb.db";
+
+void saveAndQuit(const KVStore& db) {
+    if (db.saveToFile(DB_FILE)) std::cout << "saved. bye\n";
+    else std::cout << "ERR could not save to " << DB_FILE << "\n";
+}
+
 std::vector<std::string> split(const std::string& line)
 {
     std::istringstream stream(line);
@@ -20,6 +27,10 @@ std::string toUpper(std::string s)
 }
 int main() {
     KVStore db;
+    if (!db.loadFromFile(DB_FILE)) 
+    {
+        std::cout << "ERR " << DB_FILE << " is broken, starting empty\n";
+    }
     std::string line;
     std::cout << "minidb v0.1\n";
 
@@ -27,8 +38,9 @@ int main() {
     while (true) {
         std::cout << "minidb> " << std::flush;
 
-        if (!std::getline(std::cin, line)) {
-            std::cout << "\nbye\n";
+            if (!std::getline(std::cin, line)) {
+            std::cout << "\n";
+            saveAndQuit(db);
             break;
         }
 
@@ -38,6 +50,7 @@ int main() {
 
         if (cmd == "EXIT") {
             std::cout << "bye\n";
+            saveAndQuit(db);
             break;
         } else if (cmd == "SET" && words.size() == 3)
         {
