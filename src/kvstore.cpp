@@ -1,6 +1,7 @@
 #include "kvstore.h"
 #include<cstdio>
 #include<fstream>
+#include<algorithm>
 
 
 void KVStore::set(const std::string& key, const std::string& value) {
@@ -50,4 +51,20 @@ bool KVStore::loadFromFile(const std::string& path) {
         data_[key] = value;
     }
     return true;
+}
+bool KVStore::exists(const std::string& key) const {
+    return data_.count(key) > 0;
+}
+
+std::vector<std::string> KVStore::keys() const {
+    std::vector<std::string> result;
+    for (const auto& [key, value] : data_) {
+        result.push_back(key);
+    }
+    std::sort(result.begin(), result.end());   // nice A-Z order
+    return result;
+}
+
+std::size_t KVStore::size() const {
+    return data_.size();
 }

@@ -6,6 +6,17 @@
 
 const std::string DB_FILE = "minidb.db";
 
+void printHelp() {
+    std::cout << "Commands:\n"
+              << "  SET <key> <value>   store a value\n"
+              << "  GET <key>           read a value\n"
+              << "  DEL <key>           delete a key\n"
+              << "  EXISTS <key>        1 if the key exists, else 0\n"
+              << "  KEYS                list all keys\n"
+              << "  COUNT               number of keys\n"
+              << "  HELP                show this help\n"
+              << "  EXIT                save and quit\n";
+}
 void saveAndQuit(const KVStore& db) {
     if (db.saveToFile(DB_FILE)) std::cout << "saved. bye\n";
     else std::cout << "ERR could not save to " << DB_FILE << "\n";
@@ -62,7 +73,16 @@ int main() {
            std::cout << (value ? *value : "(nil)") << "\n";
         } else if (cmd == "DEL" && words.size() == 2) {
             std::cout << (db.del(words[1]) ? "1" : "0") << "\n";
-        } else {
+                } else if (cmd == "EXISTS" && words.size() == 2) {
+            std::cout << (db.exists(words[1]) ? "1" : "0") << "\n";
+        } else if (cmd == "KEYS" && words.size() == 1) {
+            for (const auto& key : db.keys()) std::cout << key << "\n";
+        } else if (cmd == "COUNT" && words.size() == 1) {
+            std::cout << db.size() << "\n";
+        } else if (cmd == "HELP") {
+            printHelp();
+        }
+        else {
             std::cout << "ERR unknown command or wrong number of arguments\n";
         }
     }
