@@ -95,7 +95,6 @@ std::size_t KVStore::size() const {
     return data_.size();
 }
 
-// ---------- saving ----------
 
 bool KVStore::appendToWal(const std::string& record) {
     wal_ << record;

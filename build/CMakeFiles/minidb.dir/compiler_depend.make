@@ -10,8 +10,10 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o: /home/lord/Desktop/minidb/src/kvstore.c
   /usr/include/asm-generic/int-ll64.h \
   /usr/include/asm-generic/posix_types.h \
   /usr/include/asm-generic/types.h \
+  /usr/include/c++/15/algorithm \
   /usr/include/c++/15/backward/binders.h \
   /usr/include/c++/15/bit \
+  /usr/include/c++/15/bits/algorithmfwd.h \
   /usr/include/c++/15/bits/alloc_traits.h \
   /usr/include/c++/15/bits/allocator.h \
   /usr/include/c++/15/bits/basic_ios.h \
@@ -60,21 +62,29 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o: /home/lord/Desktop/minidb/src/kvstore.c
   /usr/include/c++/15/bits/refwrap.h \
   /usr/include/c++/15/bits/requires_hosted.h \
   /usr/include/c++/15/bits/std_abs.h \
+  /usr/include/c++/15/bits/stl_algo.h \
   /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
   /usr/include/c++/15/bits/stl_construct.h \
   /usr/include/c++/15/bits/stl_function.h \
+  /usr/include/c++/15/bits/stl_heap.h \
   /usr/include/c++/15/bits/stl_iterator.h \
   /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/15/bits/stl_iterator_base_types.h \
   /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_tempbuf.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
   /usr/include/c++/15/bits/streambuf.tcc \
   /usr/include/c++/15/bits/streambuf_iterator.h \
   /usr/include/c++/15/bits/string_view.tcc \
   /usr/include/c++/15/bits/stringfwd.h \
+  /usr/include/c++/15/bits/uniform_int_dist.h \
   /usr/include/c++/15/bits/unordered_map.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
   /usr/include/c++/15/bits/version.h \
   /usr/include/c++/15/cctype \
   /usr/include/c++/15/cerrno \
@@ -102,6 +112,8 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o: /home/lord/Desktop/minidb/src/kvstore.c
   /usr/include/c++/15/new \
   /usr/include/c++/15/optional \
   /usr/include/c++/15/ostream \
+  /usr/include/c++/15/pstl/execution_defs.h \
+  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
   /usr/include/c++/15/pstl/pstl_config.h \
   /usr/include/c++/15/stdexcept \
   /usr/include/c++/15/streambuf \
@@ -112,6 +124,7 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o: /home/lord/Desktop/minidb/src/kvstore.c
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
   /usr/include/c++/15/unordered_map \
+  /usr/include/c++/15/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -502,8 +515,6 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h:
 
-/usr/include/x86_64-linux-gnu/bits/wordsize.h:
-
 /usr/include/x86_64-linux-gnu/bits/waitflags.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h:
@@ -521,10 +532,6 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/types/struct___jmp_buf_tag.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
-
-/usr/include/c++/15/bits/vector.tcc:
-
-/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
 
@@ -598,21 +605,31 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/x86_64-linux-gnu/bits/byteswap.h:
 
-/usr/include/c++/15/bits/stl_uninitialized.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
-
-/usr/include/x86_64-linux-gnu/asm/errno.h:
-
 /usr/include/time.h:
 
-/usr/include/asm-generic/bitsperlong.h:
+/usr/include/stdlib.h:
 
-/usr/include/c++/15/debug/assertions.h:
+/usr/include/stdio.h:
 
-/usr/include/c++/15/bits/std_abs.h:
+/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
-/usr/include/c++/15/typeinfo:
+/usr/include/sched.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
+
+/usr/include/locale.h:
+
+/usr/include/linux/stddef.h:
+
+/usr/include/linux/sched/types.h:
+
+/usr/include/x86_64-linux-gnu/c++/15/bits/gthr-default.h:
+
+/usr/include/linux/posix_types.h:
+
+/usr/include/features.h:
 
 /usr/include/x86_64-linux-gnu/bits/errno.h:
 
@@ -634,10 +651,6 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/c++/15/bits/stringfwd.h:
 
-/usr/include/c++/15/bits/stl_vector.h:
-
-/usr/include/c++/15/cwctype:
-
 /usr/include/c++/15/bits/localefwd.h:
 
 /usr/include/c++/15/bits/functexcept.h:
@@ -653,6 +666,12 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 /usr/include/c++/15/bits/erase_if.h:
 
 /usr/include/c++/15/bits/alloc_traits.h:
+
+/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
+
+/usr/include/linux/errno.h:
+
+/usr/include/c++/15/bits/invoke.h:
 
 /usr/include/c++/15/bits/fstream.tcc:
 
@@ -674,11 +693,27 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/c++/15/bits/nested_exception.h:
 
-/usr/include/c++/15/bits/range_access.h:
+/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
+
+/usr/include/c++/15/bits/vector.tcc:
+
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/c++/15/bits/memory_resource.h:
+
+/usr/include/pthread.h:
+
+/usr/include/c++/15/bit:
+
+/usr/include/c++/15/bits/ptr_traits.h:
+
+/usr/include/c++/15/debug/debug.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
 
 /usr/include/c++/15/bits/cxxabi_init_exception.h:
+
+/usr/include/c++/15/bits/stl_heap.h:
 
 /usr/include/c++/15/bits/ostream.h:
 
@@ -702,15 +737,15 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/asm-generic/int-ll64.h:
 
+/usr/include/c++/15/cwctype:
+
+/usr/include/c++/15/bits/stl_vector.h:
+
 /usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
 
 /usr/include/c++/15/bits/locale_classes.h:
 
 /usr/include/c++/15/iosfwd:
-
-/usr/include/c++/15/bit:
-
-/usr/include/pthread.h:
 
 /usr/include/x86_64-linux-gnu/bits/time.h:
 
@@ -718,25 +753,9 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /home/lord/Desktop/minidb/src/kvstore.h:
 
-/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+/usr/include/c++/15/bits/range_access.h:
 
-/usr/include/c++/15/bits/memory_resource.h:
-
-/usr/include/c++/15/bits/allocator.h:
-
-/usr/include/stdc-predef.h:
-
-/usr/include/asm-generic/posix_types.h:
-
-/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
-
-/usr/include/c++/15/bits/stl_iterator_base_types.h:
-
-/usr/include/ctype.h:
-
-/usr/include/c++/15/bits/locale_facets.tcc:
-
-/usr/include/features.h:
+/usr/include/c++/15/algorithm:
 
 /usr/include/x86_64-linux-gnu/asm/posix_types_64.h:
 
@@ -754,9 +773,43 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/c++/15/bits/unordered_map.h:
 
+/usr/include/asm-generic/bitsperlong.h:
+
+/usr/include/c++/15/debug/assertions.h:
+
+/usr/include/c++/15/bits/std_abs.h:
+
+/usr/include/c++/15/typeinfo:
+
 /usr/include/c++/15/bits/cxxabi_forced.h:
 
+/usr/include/c++/15/bits/stl_algo.h:
+
 /usr/include/c++/15/tuple:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
+
+/usr/include/c++/15/bits/exception_defines.h:
+
+/usr/include/c++/15/bits/predefined_ops.h:
+
+/usr/include/c++/15/bits/allocator.h:
+
+/usr/include/stdc-predef.h:
+
+/usr/include/asm-generic/posix_types.h:
+
+/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
+
+/usr/include/c++/15/bits/stl_iterator_base_types.h:
+
+/usr/include/ctype.h:
+
+/usr/include/c++/15/bits/locale_facets.tcc:
+
+/usr/include/c++/15/bits/algorithmfwd.h:
+
+/usr/include/c++/15/pstl/glue_algorithm_defs.h:
 
 /usr/include/asm-generic/errno.h:
 
@@ -776,16 +829,6 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/c++/15/bits/charconv.h:
 
-/usr/include/c++/15/bits/ptr_traits.h:
-
-/usr/include/c++/15/debug/debug.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
-
-/usr/include/c++/15/bits/predefined_ops.h:
-
-/usr/include/c++/15/bits/exception_defines.h:
-
 /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h:
 
 /usr/include/c++/15/bits/hashtable_policy.h:
@@ -796,12 +839,6 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 
 /usr/include/alloca.h:
 
-/usr/include/c++/15/vector:
-
-/usr/include/c++/15/bits/stl_bvector.h:
-
-/usr/include/c++/15/bits/stl_iterator.h:
-
 /usr/include/x86_64-linux-gnu/asm/types.h:
 
 /usr/include/c++/15/ext/aligned_buffer.h:
@@ -809,6 +846,14 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 /usr/include/c++/15/ostream:
 
 /usr/include/c++/15/bits/stl_construct.h:
+
+/usr/include/c++/15/bits/stl_tempbuf.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
+
+/usr/include/x86_64-linux-gnu/asm/errno.h:
+
+/usr/include/c++/15/bits/stl_uninitialized.h:
 
 /usr/include/c++/15/bits/streambuf.tcc:
 
@@ -823,6 +868,12 @@ CMakeFiles/minidb.dir/src/kvstore.cpp.o:
 /usr/include/errno.h:
 
 /usr/include/c++/15/bits/string_view.tcc:
+
+/usr/include/features-time64.h:
+
+/usr/include/c++/15/bits/uniform_int_dist.h:
+
+/usr/include/c++/15/ios:
 
 /usr/include/c++/15/bits/utility.h:
 
@@ -856,9 +907,9 @@ CMakeFiles/minidb.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
 
-/usr/include/c++/15/bits/requires_hosted.h:
-
 /usr/include/c++/15/bits/locale_facets.h:
+
+/usr/include/c++/15/bits/requires_hosted.h:
 
 /usr/include/c++/15/cstdlib:
 
@@ -874,6 +925,10 @@ CMakeFiles/minidb.dir/src/main.cpp.o:
 
 /usr/include/c++/15/exception:
 
+/usr/include/linux/types.h:
+
+/usr/include/c++/15/ext/alloc_traits.h:
+
 /usr/include/c++/15/bits/enable_special_members.h:
 
 /usr/include/c++/15/bits/stl_iterator_base_funcs.h:
@@ -882,15 +937,11 @@ CMakeFiles/minidb.dir/src/main.cpp.o:
 
 /usr/include/c++/15/ext/numeric_traits.h:
 
-/usr/include/c++/15/ios:
+/usr/include/x86_64-linux-gnu/bits/wordsize.h:
+
+/usr/include/c++/15/pstl/execution_defs.h:
 
 /usr/include/c++/15/new:
-
-/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
-
-/usr/include/c++/15/bits/invoke.h:
-
-/usr/include/linux/errno.h:
 
 /usr/include/c++/15/optional:
 
@@ -912,30 +963,8 @@ CMakeFiles/minidb.dir/src/main.cpp.o:
 
 /usr/include/c++/15/unordered_map:
 
-/usr/include/linux/sched/types.h:
+/usr/include/c++/15/bits/stl_bvector.h:
 
-/usr/include/features-time64.h:
+/usr/include/c++/15/bits/stl_iterator.h:
 
-/usr/include/x86_64-linux-gnu/c++/15/bits/gthr-default.h:
-
-/usr/include/linux/posix_types.h:
-
-/usr/include/linux/stddef.h:
-
-/usr/include/c++/15/ext/alloc_traits.h:
-
-/usr/include/linux/types.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
-/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
-
-/usr/include/locale.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
-
-/usr/include/sched.h:
-
-/usr/include/stdio.h:
-
-/usr/include/stdlib.h:
+/usr/include/c++/15/vector:
