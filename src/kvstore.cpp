@@ -8,7 +8,6 @@ static std::string encode(const std::string& s) {
     return std::to_string(s.size()) + " " + s;
 }
 
-// Reads one "<length> <text>" piece. Returns false if the file is cut off.
 static bool readPiece(std::istream& in, std::string& out) {
     std::size_t len;
     if (!(in >> len)) return false;
