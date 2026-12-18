@@ -28,19 +28,25 @@ void printHelp() {
               << "  EXISTS <key>        1 if the key exists, else 0\n"
               << "  KEYS                list all keys\n"
               << "  COUNT               number of keys\n"
-              << "  SAVE                write a snapshot now\n"
+              << "  SAVE                save a snapshot now\n"
               << "  HELP                show this help\n"
               << "  EXIT                save and quit\n";
 }
 
 void saveAndQuit(KVStore& db) {
-    if (db.checkpoint()) std::cout << "saved. bye\n";
+    if (db.checkpoint(DB_FILE)) std::cout << "saved. bye\n";
     else std::cout << "ERR could not save\n";
 }
 
 int main() {
     KVStore db;
-    if (!db.open(DB_FILE, WAL_FILE)) {
+
+    // Startup: load snapshot -> replay log -> fresh snapshot + empty log
+    if (!db.loadFromFile(DB_FILE)) {
+        std::cout << "ERR " << DB_FILE << " is broken, starting empty\n";
+    }
+    db.replayLog(WAL_FILE);
+    if (!db.openLog(WAL_FILE) || !db.checkpoint(DB_FILE)) {
         std::cout << "ERR could not open database files\n";
         return 1;
     }
@@ -77,7 +83,7 @@ int main() {
         } else if (cmd == "COUNT" && words.size() == 1) {
             std::cout << db.size() << "\n";
         } else if (cmd == "SAVE" && words.size() == 1) {
-            std::cout << (db.checkpoint() ? "OK" : "ERR could not save") << "\n";
+            std::cout << (db.checkpoint(DB_FILE) ? "OK" : "ERR could not save") << "\n";
         } else if (cmd == "HELP") {
             printHelp();
         } else {
